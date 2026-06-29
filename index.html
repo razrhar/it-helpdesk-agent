@@ -549,38 +549,38 @@
     const TICKETS = [
       {
         id: 'JIRA-001',
-        severity: 'Basse',
-        employee: 'Sarah M.',
-        initials: 'SM',
-        message: "Mon Claude Code m'indique que je suis rate limité sur mon serveur MCP Salesforce. J'ai essayé de me ré-authentifier.",
-        steps: [
-          { tag: 'Helpdesk Agent',            msg: 'Ticket JIRA-001 reçu — analyse en cours…',                                                                          type: 'det' },
-          { tag: 'Jira',                       msg: 'Récupération des métadonnées du ticket JIRA-001',                                                                   type: 'det' },
-          { tag: 'Helpdesk Agent',             msg: 'Sévérité évaluée : Basse — routage vers Help Center Agent',                                                         type: 'llm' },
-          { tag: 'Help Center Agent',          msg: 'Vérification du statut de la licence Salesforce MCP',                                                               type: 'det' },
-          { tag: 'Help Center Agent',          msg: 'Documentation trouvée : limite de requêtes atteinte sur le serveur MCP Salesforce, reset automatique sous 24h',     type: 'llm' },
-          { tag: 'Jira',                       msg: 'Mise à jour du ticket JIRA-001 — statut : Résolu',                                                                  type: 'det' },
-          { tag: 'Helpdesk Agent',             msg: "Résolution proposée — réponse envoyée à l'employé",                                                                 type: 'llm' },
-        ],
-        response: "Bonjour Sarah, j'ai analysé votre ticket. La limite de requêtes sur votre serveur MCP Salesforce est une restriction temporaire — elle se réinitialise automatiquement sous 24h. Aucune action supplémentaire n'est requise de votre part. Si le problème persiste après 24h, contactez l'équipe Licences. Ticket JIRA-001 clôturé. ✓"
-      },
-      {
-        id: 'JIRA-002',
         severity: 'Haute',
         employee: 'Sarah M.',
         initials: 'SM',
         message: "Je reçois des alertes concernant des tentatives de connexion non autorisées sur mon compte depuis une adresse IP à l'étranger.",
         steps: [
-          { tag: 'Helpdesk Agent',             msg: 'Ticket JIRA-002 reçu — analyse en cours…',                    type: 'det' },
-          { tag: 'Jira',                       msg: 'Récupération des métadonnées du ticket JIRA-002',              type: 'det' },
+          { tag: 'Helpdesk Agent',             msg: 'Ticket JIRA-001 reçu — analyse en cours…',                    type: 'det' },
+          { tag: 'Jira',                       msg: 'Récupération des métadonnées du ticket JIRA-001',              type: 'det' },
           { tag: 'Helpdesk Agent',             msg: 'Sévérité évaluée : Haute — activation du protocole de sécurité', type: 'llm' },
           { tag: 'Escalation',                 msg: "Déclenchement de l'alerte de sécurité — niveau critique",      type: 'det' },
           { tag: 'License Procurement Agent',  msg: 'Vérification des accès actifs du compte utilisateur',          type: 'det' },
           { tag: 'Escalation',                 msg: "Notification envoyée à l'équipe SecOps",                       type: 'det' },
-          { tag: 'Jira',                       msg: "Mise à jour du ticket JIRA-002 — statut : En cours d'escalade", type: 'det' },
+          { tag: 'Jira',                       msg: "Mise à jour du ticket JIRA-001 — statut : En cours d'escalade", type: 'det' },
           { tag: 'Helpdesk Agent',             msg: "Compte suspendu temporairement — réponse envoyée à l'employé", type: 'det' },
         ],
-        response: "Bonjour Sarah, votre signalement a été traité en priorité. Des tentatives de connexion non autorisées depuis un pays étranger ont été détectées sur votre compte. Par mesure de sécurité, votre accès a été temporairement suspendu et l'équipe SecOps a été alertée. Vous serez recontacté sous 30 minutes. Ticket JIRA-002 en cours d'escalade. 🔒"
+        response: "Bonjour Sarah, votre signalement a été traité en priorité. Des tentatives de connexion non autorisées depuis un pays étranger ont été détectées sur votre compte. Par mesure de sécurité, votre accès a été temporairement suspendu et l'équipe SecOps a été alertée. Vous serez recontacté sous 30 minutes. Ticket JIRA-001 en cours d'escalade. 🔒"
+      },
+      {
+        id: 'JIRA-002',
+        severity: 'Basse',
+        employee: 'Sarah M.',
+        initials: 'SM',
+        message: "Mon Claude Code m'indique que je suis rate limité sur mon serveur MCP Salesforce. J'ai essayé de me ré-authentifier.",
+        steps: [
+          { tag: 'Helpdesk Agent',            msg: 'Ticket JIRA-002 reçu — analyse en cours…',                                                                          type: 'det' },
+          { tag: 'Jira',                       msg: 'Récupération des métadonnées du ticket JIRA-002',                                                                   type: 'det' },
+          { tag: 'Helpdesk Agent',             msg: 'Sévérité évaluée : Basse — routage vers Help Center Agent',                                                         type: 'llm' },
+          { tag: 'Help Center Agent',          msg: 'Vérification du statut de la licence Salesforce MCP',                                                               type: 'det' },
+          { tag: 'Help Center Agent',          msg: 'Documentation trouvée : limite de requêtes atteinte sur le serveur MCP Salesforce, reset automatique sous 24h',     type: 'llm' },
+          { tag: 'Jira',                       msg: 'Mise à jour du ticket JIRA-002 — statut : Résolu',                                                                  type: 'det' },
+          { tag: 'Helpdesk Agent',             msg: "Résolution proposée — réponse envoyée à l'employé",                                                                 type: 'llm' },
+        ],
+        response: "Bonjour Sarah, j'ai analysé votre ticket. La limite de requêtes sur votre serveur MCP Salesforce est une restriction temporaire — elle se réinitialise automatiquement sous 24h. Aucune action supplémentaire n'est requise de votre part. Si le problème persiste après 24h, contactez l'équipe Licences. Ticket JIRA-002 clôturé. ✓"
       },
     ];
 
